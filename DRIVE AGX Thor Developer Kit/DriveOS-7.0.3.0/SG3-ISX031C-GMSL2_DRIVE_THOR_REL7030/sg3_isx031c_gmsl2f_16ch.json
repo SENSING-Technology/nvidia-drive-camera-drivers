@@ -1,0 +1,100 @@
+{
+  "platformConfigs": [
+    {
+      "name": "SG3_ISX031C_GMSL2F_16CH",
+      "description": "16 ISX031 cameras on three MAX96724 and one MAX96712",
+      "enableMasks": [
+        "0x1111",
+        "0x1111",
+        "0x1111",
+        "0x1111"
+      ],
+      "deviceBlocks": [
+        {
+          "simulatorMode": false,
+          "slaveMode": false,
+          "csiPort": "csi-ab",
+          "phyMode": "cphy",
+          "groupInitProg": true,
+          "homogenousModules": true,
+          "deserializer": "MAX96724_Fusa_nv",
+          "cameraModules": [
+            {
+              "linkIndex": 0,
+              "name": "SG3_ISX031C_GMSL2F_96724",
+              "sensors": [
+                {
+                  "name": "ISX031",
+                  "id": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "simulatorMode": false,
+          "slaveMode": false,
+          "csiPort": "csi-d",
+          "phyMode": "cphy",
+          "groupInitProg": true,
+          "homogenousModules": true,
+          "deserializer": "MAX96724_Fusa_nv",
+          "cameraModules": [
+            {
+              "linkIndex": 0,
+              "name": "SG3_ISX031C_GMSL2F_96724",
+              "sensors": [
+                {
+                  "name": "ISX031",
+                  "id": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "simulatorMode": false,
+          "slaveMode": false,
+          "csiPort": "csi-ef",
+          "phyMode": "cphy",
+          "groupInitProg": true,
+          "homogenousModules": true,
+          "deserializer": "MAX96712_Fusa_nv",
+          "cameraModules": [
+            {
+              "linkIndex": 0,
+              "name": "SG3_ISX031C_GMSL2F",
+              "sensors": [
+                {
+                  "name": "ISX031",
+                  "id": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "simulatorMode": false,
+          "slaveMode": false,
+          "csiPort": "csi-gh",
+          "phyMode": "cphy",
+          "groupInitProg": true,
+          "homogenousModules": true,
+          "deserializer": "MAX96724_Fusa_nv",
+          "cameraModules": [
+            {
+              "linkIndex": 0,
+              "name": "SG3_ISX031C_GMSL2F_96724",
+              "sensors": [
+                {
+                  "name": "ISX031",
+                  "id": 12
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

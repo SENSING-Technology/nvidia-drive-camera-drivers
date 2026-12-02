@@ -59,6 +59,10 @@ $ ./nvsipl_camera -c SG3_ISX031C_GMSL2F_96724_CPHY_x4 -m '0x0000 0x0001 0x0000 0
 
 # For Port4,link0
 $ ./nvsipl_camera -c SG3_ISX031C_GMSL2F_96724_CPHY_x4 -m '0x0001 0x0000 0x0000 0x0000' -R -0 -1 -2 -s
+
+# For Port1/Port2/Port3/Port4
+$ ./nvsipl_camera -t ./sg3_isx031c_gmsl2f_16ch.json -c SG3_ISX031C_GMSL2F_16CH -m '0x1111 0x1111 0x1111 0x1111' -R -0 -1 -2 -s
+
 ```
 
 4.Show Metadata (Exposure Time)
